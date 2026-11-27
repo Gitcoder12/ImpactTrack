@@ -114,3 +114,9 @@ This section supplements the maintainer-authored README above. The original text
 - Tracking donations to a community water project
 - Following fund allocation for disaster relief
 - Recording evidence-backed project progress
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
