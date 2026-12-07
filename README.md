@@ -1,5 +1,28 @@
 # ImpactTrack
 
+<!-- BOOK-NAV-START -->
+## Contents
+
+| Chapter | Type |
+|---|---|
+| 01 · [Overview](#overview) | Chapter |
+| 02 · [Core Features](#core-features) | Chapter |
+| 03 · [MVP Scope](#mvp-scope) | Chapter |
+| 04 · [Architecture (planned)](#architecture-planned) | Chapter |
+| 05 · [Key Concepts](#key-concepts) | Chapter |
+| 06 · [Future Enhancements](#future-enhancements) | Chapter |
+| 07 · [Status](#status) | Chapter |
+| 08 · [Goal](#goal) | Chapter |
+| 09 · [AI-maintained project notes (secondary — 2026-11-13)](#ai-maintained-project-notes-secondary-2026-11-13) | Chapter |
+| 10 · [Engineering Audit & Handover — 2026-11-17](#engineering-audit-handover-2026-11-17) | Chapter |
+| 11 · [Confirmed findings](#confirmed-findings) | Section |
+| 12 · [Next actions](#next-actions) | Section |
+| 13 · [Examples Used](#examples-used) | Chapter |
+<!-- BOOK-NAV-END -->
+
+---
+
+
 ImpactTrack is a transparency layer for charitable giving.
 It enables tracking of donations, fund allocation, and real-world impact through structured updates.
 
@@ -115,8 +138,3 @@ This section supplements the maintainer-authored README above. The original text
 - Following fund allocation for disaster relief
 - Recording evidence-backed project progress
 
----
-
-## Repository navigation
-
-[Alphabetical file index](FILE_INDEX.md)
